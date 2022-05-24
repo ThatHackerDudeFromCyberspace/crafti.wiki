@@ -3,10 +3,10 @@ Crafti requires an Ndless-SDK installation as well as a few other utilities
 ## Ndless-SDK
 You can follow the instruction [here](https://hackspire.org/index.php/C_and_assembly_development_introduction) to install Ndless-SDK
 
-## QT and ConvertIMG [OPTIONAL]
+## QT and ConvertIMG [OPTIONAL IF YOU WANT TO CHANGE GUI TEXTURES AND EMBEDDED TEXTURES]
 ConvertIMG is required to build textures
 
-Requirements: qt5-qmake qtbase5-dev
+Requirements: qt5-qmake qtbase5-dev imagemagick
 
 ~~~bash
 cd <PATH TO CRAFTI>/nGL/tools/
@@ -23,9 +23,9 @@ git clone --recursive https://github.com/Bluebotlaboratories/crafti.git
 ~~~
 
 # Building Crafti Textures [OPTIONAL]
-If you want to have custom textures baked-into Crafti, you can do so by replacing the coresponsing textures in the [textures](../tree/master/textures) folder and then running the following command at the base of the repository:
+If you want to have custom textures baked-into Crafti, you can do so by replacing the coresponsing textures in the [textures](../tree/master/textures) folder and then running the following command **in the textures folder**:
 ~~~bash
-make textures
+make # Make sure you run it in the textures folder
 ~~~
 
 # Building Crafti
