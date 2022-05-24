@@ -27,6 +27,9 @@ If you want to have custom textures baked-into Crafti, you can do so by replacin
 ~~~bash
 make # Make sure you run it in the textures folder
 ~~~
+Note:
+Crafti allows loading custom textures from `documents/ndless/crafti.ppm.tns` however, this is only for the terrain.png textures, other textures need to be edited and rebuilt (building textures with custom terrain.png is also possible as Crafti loads the built-in texture by default)
+Also note: inventory.png and inv_selection.png are actually cropped from gui.png and part_fire.png is cropped from particles.png so editing these images directly may not work, instead edit gui.png and particles.png respectively
 
 # Building Crafti
 To build Crafti so you can run it on a calculator or emulator, run
