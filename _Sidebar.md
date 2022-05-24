@@ -1,3 +1,2 @@
-[Home](Home)
-***
+[Home](Home)  
 [Building Crafti](Building-crafti)
