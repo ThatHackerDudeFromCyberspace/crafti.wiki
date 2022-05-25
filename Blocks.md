@@ -1,6 +1,9 @@
-This section covers the development of standard blocks and how you can add a block to Crafti, or customize a pre-existing block
+This section covers the development of blocks and how you can add a block to Crafti, or customize a pre-existing block
 
-Blocks are broken-down into 4 main sections:
+
+There are two main types of blocks:
+
+[Regular Blocks](Regular-Blocks), which are broken-down into 4 main sections:
 1. Their [definition](Block-Definitions)
 2. Their [textures](Block-Textures)
 3. Their [renderer](Block-Renderers)
@@ -8,3 +11,14 @@ Blocks are broken-down into 4 main sections:
 
 
 By going through those 4 steps, you should gain an understanding on how blocks are implemented in Crafti
+
+
+And their more advanced counterpart:
+
+[Special Blocks](Special-Blocks), which are similar to regular blocks, however, they have more advanced logic and can store data, similar to TileEntities in Minecraft
+
+They are broken down into the same 4 parts as [Regular Blocks](Regular-Blocks), however, there are variations and most logic is handled by the renderer:
+1.
+2.
+3.
+4.
