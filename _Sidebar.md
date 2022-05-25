@@ -1,4 +1,37 @@
-[Home](Home)  
-[Building Crafti](Building-crafti)
-[Crafti Development](Crafti-Development)
-* test
+* [Home](Home)  
+* [Building Crafti](Building-crafti)  
+* [Crafti Development](Crafti-Development)  
+  * Inventory
+    * Adding blocks to inventory
+    * Changing inventory parameters
+  * Blocks
+    * Regular Blocks
+      * Block Definitions
+      * Block Textures
+      * Block Renderers
+      * Block Name
+      * Tutorial: Top Furnace
+    * Special Blocks
+      * Special Block Definitions
+      * Special Block Textures
+      * Block Name
+      * Block Data
+      * Tick() and Saving Data
+      * Block Renderer/Logic & API
+      * Tutorial: Redstone Wool
+    * FULL Block Renderer Documentation
+      * Warning
+      * All Included Renderers
+      * Block Meshes
+      * Block Collision
+      * Block Transparency
+  * Redstone
+    * How Redstone works in Crafti
+    * Redstone in special blocks
+  * World
+    * Chunks
+    * World Generation
+      * Structure Generation
+  * Localisation
+    * Setting language
+    * Adding language
