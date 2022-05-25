@@ -4,13 +4,13 @@
   * Inventory
     * Adding blocks to inventory
     * Changing inventory parameters
-  * Blocks
-    * Regular Blocks
-      * Block Definitions
-      * Block Textures
-      * Block Renderers
-      * Block Name
-      * Tutorial: Top Furnace
+  * [Blocks](Blocks)
+    * [Regular Blocks](Regular-Blocks)
+      * [Block Definitions](Block-Definitions)
+      * [Block Textures](Block-Textures)
+      * [Block Renderers](Block-Renderers)
+      * [Block Name](Block-Name)
+      * [Tutorial: Top Furnace]
     * Special Blocks
       * Special Block Definitions
       * Special Block Textures
