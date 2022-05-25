@@ -22,3 +22,7 @@ They are broken down into the same 4 parts as [Regular Blocks](Regular-Blocks), 
 2.
 3.
 4.
+
+
+
+**NOTE: For both block types, they must both be added to the inventory if you want them to be useable by the player**
