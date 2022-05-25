@@ -9,4 +9,4 @@ If you plan on improving Crafti, don't forget to fork this repo so you can then 
 
 Please see the sidebar for Wiki navigation
 
-A good place to start is recommended to be reading through the [Blocks](Blocks) section
+A good place to start would be the [Blocks](Blocks) section and the [Special Blocks](Special-Blocks) section
