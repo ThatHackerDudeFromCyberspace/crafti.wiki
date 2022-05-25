@@ -2,3 +2,11 @@
 I mean not necessarily but it's extremely helpful
 
 # Crafti Development
+Crafti is written in C++ and has a relatively intuitive codebase
+
+This Wiki contains all the documentation that you will require in order to develop Crafti for your own purposes.
+If you plan on improving Crafti, don't forget to fork this repo so you can then make a Pull Request.
+
+Please see the sidebar for Wiki navigation
+
+A good place to start is recommended to be reading through the [Blocks](Blocks) section
