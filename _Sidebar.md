@@ -25,7 +25,7 @@
       * Block Meshes
       * Block Collision
       * Block Transparency
-      * Block Data Structure
+      * [Block Data Structure](Block-Data-Structure)
   * Redstone
     * How Redstone works in Crafti
     * Redstone in special blocks
