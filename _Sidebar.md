@@ -19,12 +19,13 @@
       * Tick() and Saving Data
       * Block Renderer/Logic & API
       * Tutorial: Redstone Wool
-    * FULL Block Renderer Documentation
+    * Advanced Block Documentation
       * Warning
       * All Included Renderers
       * Block Meshes
       * Block Collision
       * Block Transparency
+      * Block Data Structure
   * Redstone
     * How Redstone works in Crafti
     * Redstone in special blocks
