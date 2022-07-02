@@ -26,7 +26,7 @@ static const BLOCK_TEXTURE texture_atlas[][16] =
 };
 ~~~
 
-The array represents the texture atlas, with blocks in their corresponding locations, you can see how the array has the same size as the texture atlas, for example: Grass is 0,0 in the [terrain.png](../blob/master/textures/terrain.png), therefore, it is in the top-left-hand corner in the array
+The array represents the texture atlas, with blocks in their corresponding locations, you can see how the array has the same size as the texture atlas, for example: Grass is 0,0 in the `[terrain.png](../blob/main/textures/terrain.png)`, therefore, it is in the top-left-hand corner in the array
 
 Now, blocks aren't all single-sided, and many of them have multiple faces with different textures, which is also customizable in Crafti, there are 11 functions that let you do this:
 ~~~cpp
@@ -58,13 +58,13 @@ They each correspond to the sides shown by this table:
 | SWF(block) | Sides Without Front     |                    |                    | :heavy_check_mark: | :heavy_check_mark: |                    | :heavy_check_mark: |
 | AWF(block) | All Sides Without Front | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |                    | :heavy_check_mark: |
 
-Note: The argument for the function is the Block's name defined in [`terrain.h`](../blob/master/terrain.h#L13)
+Note: The argument for the function is the Block's name defined in `[`terrain.h`](../blob/main/terrain.h#L13)`
 For example, the grass texture at [0][0] is only for the top, so we write:
 ~~~cpp
 TOP(BLOCK_GRASS)
 ~~~
 
-And the sides are at [0][3] (x-y coordinates on [`terrain.png`](../blob/master/textures/terrain.png)), so the array looks like:
+And the sides are at [0][3] (x-y coordinates on `[`terrain.png`](../blob/main/textures/terrain.png)`), so the array looks like:
 ~~~cpp
 { TOP(BLOCK_GRASS), NON, NON, SID(BLOCK_GRASS), NON, NON, NON, NON, NON, NON, NON, NON, NON, NON, NON, NON },
 ~~~
