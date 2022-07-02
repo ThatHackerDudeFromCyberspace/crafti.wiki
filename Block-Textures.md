@@ -1,7 +1,7 @@
 All block textures are defined by [`terrain.png`](../blob/main/textures/terrain.png) which essentially is an atlas for all the textures which Crafti uses to render its blocks and is compatible with all Minecraft texture atlases 1.3+
 
 The actual texture definitions, however, are a little more complicated.
-Block texture mappings are defined in [`terrain.cpp`](../blob/main/terrain.cpp#L62)
+Block texture mappings are defined in [`terrain.cpp`](../blob/main/terrain.cpp#L61)
 
 ~~~cpp
 //Maps location in texture atlas to block ID
