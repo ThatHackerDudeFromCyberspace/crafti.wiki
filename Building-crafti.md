@@ -1,5 +1,6 @@
 # Requirements
-Crafti requires an Ndless-SDK installation as well as a few other utilities
+Crafti requires an Ndless-SDK installation as well as a few other utilities  
+Note: these instructions are intended to be run on a Debian-based Linux system, so they may not work on other OSes
 ## Ndless-SDK
 You can follow the instruction [here](https://hackspire.org/index.php/C_and_assembly_development_introduction) to install Ndless-SDK
 
