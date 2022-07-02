@@ -1,6 +1,6 @@
 Regular blocks are each defines with an ID, similar to early versions of Minecraft
 
-In order to create an additional block, you must first define it in the [`terrain.h`](../blob/master/terrain.h#L13) block definitions:
+In order to create an additional block, you must first define it in the [`terrain.h`](../blob/main/terrain.h#L13) block definitions:
 
 ~~~cpp
 typedef uint8_t BLOCK;
