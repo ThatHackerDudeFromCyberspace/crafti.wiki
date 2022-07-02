@@ -6,10 +6,10 @@ You can follow the instruction [here](https://hackspire.org/index.php/C_and_asse
 ## QT and ConvertIMG [OPTIONAL IF YOU WANT TO CHANGE GUI TEXTURES AND EMBEDDED TEXTURES]
 ConvertIMG is required to build textures
 
-Requirements: qt5-qmake qtbase5-dev imagemagick
+Requirements: `qt5-qmake qtbase5-dev imagemagick`
 
 ~~~bash
-cd ~ # Must be you home directory
+cd ~ # Must be your home directory
 https://github.com/Vogtinator/ConvertImg.git
 cd ConvertImg/ConvertImg/
 qmake ConvertImg.pro
