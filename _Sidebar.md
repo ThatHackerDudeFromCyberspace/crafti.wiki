@@ -10,7 +10,7 @@
       * [Block Textures](Block-Textures)
       * [Block Renderers](Block-Renderers)
       * [Block Name](Block-Name)
-      * [Tutorial: Top Furnace]
+      * [Tutorial: Top Furnace](./%5BTutorial:-Top-Furnace%5D)
     * Special Blocks
       * Special Block Definitions
       * Special Block Textures
