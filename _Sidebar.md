@@ -25,6 +25,7 @@
       * Block Meshes
       * Block Collision
       * Block Transparency
+      * Block Renderer Texture "Cropping"
       * [Block Data Structure](Block-Data-Structure)
   * Redstone
     * How Redstone works in Crafti
