@@ -15,7 +15,8 @@ By going through those 4 steps, you should gain an understanding on how blocks a
 
 And their more advanced counterpart:
 
-[Special Blocks](Special-Blocks), which are similar to regular blocks, however, they have more advanced logic and can store data, similar to TileEntities in Minecraft
+[Special Blocks](Special-Blocks), which are similar to regular blocks, however, they have more advanced logic and can store data, similar to TileEntities in Minecraft.
+Special blocks achieve this by using a custom renderer, meaning that anything which wants to have custom logic in it must implement it in the block's renderer
 
 They are broken down into the same 4 parts as [Regular Blocks](Regular-Blocks), however, there are variations and most logic is handled by the renderer:
 1.
@@ -25,4 +26,4 @@ They are broken down into the same 4 parts as [Regular Blocks](Regular-Blocks), 
 
 
 
-**NOTE: For both block types, they must both be added to the inventory if you want them to be useable by the player**
+**NOTE: For multiple block types, they must each be added to the inventory if you want them to be useable by the player**
