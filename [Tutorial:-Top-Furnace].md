@@ -150,3 +150,11 @@ As our new "front furnace" is the last block, we simply need to have to add its 
     "Front Furnace" // Add our new block from the tutorial
 };
 ~~~
+
+## Building Crafti
+So, now we have completed the block, all we have to do is build Crafti:
+~~~bash
+make all
+~~~
+
+And now, we simply need to copy the crafti.tns file which can be located in the `release` folder
