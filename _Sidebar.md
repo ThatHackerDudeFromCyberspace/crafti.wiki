@@ -14,10 +14,10 @@
     * Special Blocks
       * Special Block Definitions
       * Special Block Textures
-      * Block Name
-      * Block Data
+      * Special Block Name
+      * Special Block Renderers/Logic
+      * Special Block Data
       * Tick() and Saving Data
-      * Block Renderer/Logic & API
       * Tutorial: Redstone Wool
     * Advanced Block Documentation
       * Warning
@@ -26,6 +26,8 @@
       * Block Collision
       * Block Transparency
       * Block Renderer Texture "Cropping"
+      * All Block Renderer Parameters
+      * All Block Renderer Functions
       * [Block Data Structure](Block-Data-Structure)
   * Redstone
     * How Redstone works in Crafti
@@ -35,5 +37,5 @@
     * World Generation
       * Structure Generation
   * Localisation
-    * Setting language
-    * Adding language
+    * Setting the game's language
+    * Adding a language
