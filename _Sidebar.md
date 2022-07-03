@@ -1,8 +1,8 @@
 * [Home](Home)  
 * [Building Crafti](Building-crafti)  
 * [Crafti Development](Crafti-Development)  
-  * Inventory
-    * Adding blocks to inventory
+  * [Inventory](Inventory)
+    * [Adding blocks to inventory](Inventory#modifying-the-inventory)
     * Changing inventory parameters
   * [Blocks](Blocks)
     * [Regular Blocks](Regular-Blocks)
