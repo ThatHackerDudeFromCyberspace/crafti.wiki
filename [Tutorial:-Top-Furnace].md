@@ -151,6 +151,23 @@ As our new "front furnace" is the last block, we simply need to have to add its 
 };
 ~~~
 
+## Adding the block to the inventory
+The last step is to add the block to the inventory, in order to do this, we will edit the [`blocklisttask.cpp`](../blob/main/blocklisttask.cpp#L16) as so:
+~~~cpp
+    getBLOCKWDATA(BLOCK_CARPET, 8),
+    getBLOCKWDATA(BLOCK_CARPET, 9),
+    getBLOCKWDATA(BLOCK_CARPET, 10),
+    getBLOCKWDATA(BLOCK_CARPET, 11),
+    getBLOCKWDATA(BLOCK_CARPET, 12),
+    getBLOCKWDATA(BLOCK_CARPET, 13),
+    getBLOCKWDATA(BLOCK_CARPET, 14),
+    getBLOCKWDATA(BLOCK_CARPET, 15),
+
+    BLOCK_FRONT_FURNACE // Add our new block
+};
+~~~
+This essentially adds our new block to the array containing the items in the inventory which is shown to the user
+
 ## Building Crafti
 So, now we have completed the block, all we have to do is build Crafti:
 ~~~bash
