@@ -15,5 +15,12 @@ The key for block data is:
 
 🟩GREEN: Just a regular bit, not currently used for anything.  
 🟦BLUE: The currently used 7-bits for the integer block ID, the green bit could be used in block IDs greater than 127, however, it doesn't represent anything  
-  
-NOTE: The block ID gap between special and regular blocks is not needed, but allows for additional regular blocks
+
+Fun Fact: The block ID gap between special and regular blocks is not needed, but allows for additional regular blocks to be added easily
+
+NOTE: The Redstone bit is a legacy thing for compatability with old maps, do not use it for anything, to determine redstone power and related stuff, see the corresponding page in the wiki:
+> Every block is stored as 16 bits (`BLOCK_WDATA`), the lower 8 bits are the block number and the higher 8 bits the data, which is specific to each block.
+>
+> In previous releases, the high bit of the data of every block (independent of the type) determined whether the block was redstone powered, but after the redstone rewrite that is no longer the case. For compatibility with existing maps, this bit is currently ignored for non-redstone blocks.
+
+_Originally posted by @Vogtinator in https://github.com/Vogtinator/crafti/issues/19#issuecomment-1141261263_
