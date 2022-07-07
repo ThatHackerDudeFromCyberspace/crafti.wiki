@@ -5,8 +5,9 @@ Note: these instructions are intended to be run on a Debian-based Linux system, 
 ## Ndless-SDK
 You can follow the instruction [here](https://hackspire.org/index.php/C_and_assembly_development_introduction) to install Ndless-SDK
 
-## QT and ConvertIMG [OPTIONAL IF YOU WANT TO CHANGE GUI TEXTURES AND EMBEDDED TEXTURES]
-ConvertIMG is required to build textures
+## QT and imagemagick
+**[OPTIONAL, ONLY REQUIRED IF YOU WANT TO CHANGE GUI TEXTURES AND EMBEDDED TEXTURES]**  
+imagemagick is required to build textures
 
 Requirements: `qt5-qmake qtbase5-dev imagemagick`
 
