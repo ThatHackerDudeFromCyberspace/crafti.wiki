@@ -37,6 +37,18 @@ to the `~/.bashrc` file
 git clone --recursive https://github.com/Bluebotlaboratories/crafti.git
 ~~~  
   
+# Modifying Crafti Terrain.png
+Crafti uses a modified terrain.png atlas to manage its textures, the layout is similar **_but not the same_** as the one used in [TU69](https://minecraft.fandom.com/wiki/Terrain.png#:~:text=1.0.11-,TU69,-1.76) and can be generated from a standard resource pack using the `convert-textures.sh` script in the `textures` folder.  
+To use the script:
+1. Copy the script to the root of the resource pack
+2. Run the script
+3. If all goes well, the root of the resource pack should now contain a usable terrain.png which can then be copied to Crafti's `textures` folder
+  
+NOTE: Resource packs that use custom models may not work as their textures may be different, for example, to use the PureBDCraft textures, the `convert-bdcraft-textures.sh` script must be used, and the script must be modified on a case-by-case basis for texture packs and whatnot.
+Additionally, the texture pack must have **ALL** textures, as Minecraft normally falls back to vanilla textures if they are missing, however, the script doesn't and the missing textures must be added manually
+Also, the script uses amethyst as a placeholder for blocks that are missing.
+
+
 # Building Crafti Textures [OPTIONAL]
 If you want to have custom textures baked-into Crafti, you can do so by replacing the coresponsing textures in the [textures](../tree/main/textures) folder and then running the following command **in the textures folder**:  
 ~~~bash
