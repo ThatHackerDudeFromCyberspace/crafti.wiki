@@ -1,6 +1,6 @@
 * [Home](Home)  
 * [Building Crafti](Building-crafti)  
-* [Crafti-textures](Crafti-textures)  
+* [Crafti textures](Crafti-textures)  
 * [Crafti Development](Crafti-Development)  
   * [Inventory](Inventory)
     * [Adding blocks to inventory](Inventory#modifying-the-inventory)
