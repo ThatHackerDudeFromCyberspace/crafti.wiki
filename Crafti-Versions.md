@@ -18,6 +18,7 @@ Pre-releases before v1.3-CR13PR1 follow the old tagging scheme, however, the rel
 
 Crafti has 3 types of pre-releases:
 ~~~
+DB    - Development build, not usually publically released, has no version number like the other pre-release types (PR1, PR2, e.t.c.)
 EP    - Experimental preview, very unstable, just for fun if you want to mess around with the new features
 PR    - Pre-Release, somewhat fixed bleeding edge, probably a little buggy but not as bad as Experimental Previews
 RC    - Release-Canidate, less buggy, ready for release if no bugs are round
