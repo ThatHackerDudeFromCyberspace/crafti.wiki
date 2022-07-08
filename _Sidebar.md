@@ -1,5 +1,6 @@
 * [Home](Home)  
 * [Building Crafti](Building-crafti)  
+* [Crafti Versions](Crafti-Versions)  
 * [Crafti textures](Crafti-textures)  
 * [Crafti Development](Crafti-Development)  
   * [Inventory](Inventory)
