@@ -1,4 +1,5 @@
 Crafti versions are stored in the releases section with the changelogs between each version also being there  
+Crafti also has nightly releases available [here](https://github.com/Bluebotlaboratories/crafti/actions/workflows/CI.yml), simply choose a successful build and download its build artifacts
 
 Crafti releases are tagged with their version number, eg: v1.2  
 
