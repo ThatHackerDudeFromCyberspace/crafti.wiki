@@ -1,6 +1,6 @@
 [TBA]
 
-Textures are from [BDCraft](https://bdcraft.net/)
+The default textures are from [BDCraft](https://bdcraft.net/)
 
 All textures are from PureBDCraft 1.18 32x except for:
 - Redstone Torch and Daylight Sensor textures are taken from PureBDCraft 1.9 32x
